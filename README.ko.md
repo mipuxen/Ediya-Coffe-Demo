@@ -12,7 +12,7 @@
 ![MUI](https://img.shields.io/badge/MUI_5-007FFF?logo=mui&logoColor=fff)
 ![Vercel](https://img.shields.io/badge/Deployed_on_Vercel-000?logo=vercel&logoColor=fff)
 
-<img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="820">
+<img src="docs/screenshots/hero-desktop.png" alt="홈 히어로: 원두부터 완성까지 아이스 아메리카노 이야기" width="820">
 
 </div>
 
@@ -30,13 +30,12 @@
 
 ## 스크린샷
 
-| 메뉴 (데스크톱) | 마이 블루로드 (모바일) |
-|---|---|
-| <img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="420"> | <img src="docs/screenshots/my-blueroad-mobile.png" alt="모바일 마이 블루로드 즐겨찾기" width="170"> |
+| 메뉴 (데스크톱) | 홈 (모바일) | 마이 블루로드 (모바일) |
+|---|---|---|
+| <img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="420"> | <img src="docs/screenshots/hero-mobile.png" alt="모바일 히어로" width="170"> | <img src="docs/screenshots/my-blueroad-mobile.png" alt="모바일 마이 블루로드 즐겨찾기" width="170"> |
 
 ## 기능
-- **자동 재생 3D 히어로**(three.js): 봉투와 가위, 실시간 도징 화면이 달린 그라인더, 얼음·에스프레소·물, 반투명 로고가 새겨진 잔까지. 일시정지·다시 보기·5개 단계 칩 제공, 스크롤 불필요.
-- **히어로 영상(선택)**: 생성한 영상을 넣으면 3D 장면 대신 재생되고, 영상이 없으면 3D 애니메이션이 대신합니다([히어로 영상 사용하기](#히어로-영상-사용하기)).
+- **히어로 스토리**: AI로 만든 사진 5장(원두 → 그라인더 → 얼음 위 에스프레소 → 물 → 완성)을 천천히 확대되고 부드럽게 넘어가는 10초 영상으로 엮었습니다. 단계 자막이 영상과 함께 움직입니다.
 - **소리**: WebAudio로 만든 파도·카페 분위기와 애니메이션에 맞춰 나는 그라인더·물·잔 소리. 버튼을 누르기 전에는 무음.
 - **메뉴**: 61개 음료, 카테고리, 필터(아이스 전용·제로슈가·카페인 없음), 정렬, 검색.
 - **메뉴 상세**: 드래그로 돌려보는 3D 잔, 사이즈·온도·옵션, 맛 그래프, 함께 보면 좋은 메뉴.
@@ -99,7 +98,7 @@ public/locales/         kr, en, ru 번역
 
 ## 로드맵
 - [ ] 매장 주소·영업시간·전화번호 (채우기 전까지 섹션 숨김)
-- [ ] 생성한 애니메이션으로 만든 실제 히어로 영상
+- [x] 생성한 이미지로 만든 히어로 영상
 - [ ] 계정·커뮤니티 게시판용 NestJS + 데이터베이스 API
 
 ## 참고 및 한계

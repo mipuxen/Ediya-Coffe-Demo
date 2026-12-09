@@ -13,7 +13,7 @@ import { MENU } from '../../data/menu';
 /* The whole story plays by itself, no scrolling needed; the chips jump to a stage and the button pauses/plays.
    - If a hero video exists in /public/video it plays (captions + chips follow its timeline).
    - Otherwise the real-time 3D scene runs: ~16 s from bag to finished glass, a short hold, then it loops. */
-const PLAY_SEC = 16;
+const PLAY_SEC = 10; // same length as the hero video
 const HOLD_SEC = 3.2;
 const STAGE_KEYS = ['s1', 's2', 's3', 's4', 's5'];
 
