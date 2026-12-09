@@ -1867,3 +1867,57 @@ button {
 		bottom: 36px;
 	}
 }
+/* ---------- cream header with the navy logo block (BlueRoad brand) ---------- */
+$paper: #f4efe6;
+$sea: #0b2a44;
+.e-nav,
+.e-nav.solid,
+.e-mtop,
+.e-mtop.solid {
+	background: rgba(244, 239, 230, 0.96);
+	backdrop-filter: blur(12px);
+	box-shadow: 0 1px 0 rgba(11, 42, 68, 0.1);
+	color: $sea;
+}
+.e-nav .e-logo,
+.e-mtop .e-logo {
+	background: $sea;
+	color: $paper;
+	padding: 7px 16px 7px 10px;
+	border-radius: 14px;
+	.e-logo-mark svg .e-mark-frame {
+		fill: $sea;
+		stroke-opacity: 0;
+	}
+}
+.e-nav .e-nav-links a {
+	color: rgba(11, 42, 68, 0.72);
+	&:hover {
+		color: $sea;
+		background: rgba(11, 42, 68, 0.06);
+	}
+	&.on {
+		color: $paper;
+		background: $sea;
+	}
+}
+.e-nav .e-cart-btn,
+.e-mtop .e-cart-btn {
+	border-color: rgba(11, 42, 68, 0.25);
+	background: rgba(11, 42, 68, 0.04);
+	color: $sea;
+}
+.e-nav .e-join,
+.e-nav .e-lang,
+.e-mtop .e-lang {
+	color: $sea !important;
+}
+.e-nav .e-sound,
+.e-mtop .e-sound {
+	border-color: rgba(11, 42, 68, 0.25);
+	background: rgba(11, 42, 68, 0.04);
+	color: $sea;
+	.eq i {
+		background: $sea;
+	}
+}
