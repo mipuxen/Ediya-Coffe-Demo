@@ -4,7 +4,7 @@
 
 **A coffee-shop website that helps non-Korean speakers order at the counter.**
 
-[Live demo](https://ediya-coffe-demo.vercel.app) · [한국어](./README.ko.md)
+[Live demo](https://blueroad-coffee.vercel.app) · [한국어](./README.ko.md)
 
 ![Next.js](https://img.shields.io/badge/Next.js_14-000?logo=nextdotjs&logoColor=fff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)
@@ -47,8 +47,8 @@ Browse the menu on your phone, add drinks to a cart, and the cart turns into a s
 
 ## Getting started
 ```bash
-git clone https://github.com/mipuxen/Ediya-Coffe-Demo.git
-cd Ediya-Coffe-Demo
+git clone https://github.com/mipuxen/blueroad-coffee.git
+cd blueroad-coffee
 yarn install
 yarn dev            # http://localhost:3000
 ```
