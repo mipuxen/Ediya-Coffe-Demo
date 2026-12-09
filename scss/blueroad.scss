@@ -1921,3 +1921,23 @@ $sea: #0b2a44;
 		background: $sea;
 	}
 }
+
+/* ---------- footer layout: full width, content centered ---------- */
+.e-footer {
+	margin-top: 0 !important;
+	width: 100% !important;
+	flex: 1 1 100%;
+	> .container {
+		width: min(1300px, calc(100% - 48px)) !important;
+		margin: 0 auto;
+		flex-direction: row;
+		flex-wrap: wrap;
+	}
+	&.mobile > .container {
+		width: calc(100% - 32px) !important;
+		flex-direction: column;
+	}
+	> .container.e-foot-bottom {
+		flex-direction: column;
+	}
+}
