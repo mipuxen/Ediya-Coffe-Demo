@@ -28,7 +28,7 @@ export function createHeroScene(canvas: HTMLCanvasElement, opts: { mobile: boole
 	video.className = 'e-hero-video';
 	video.src = VIDEO_SRC;
 	video.muted = true;
-	video.loop = true;
+	video.loop = false; // the caption timer drives the video, so it never runs ahead of the captions
 	video.playsInline = true;
 	video.preload = 'auto';
 	video.setAttribute('muted', '');
@@ -46,8 +46,22 @@ export function createHeroScene(canvas: HTMLCanvasElement, opts: { mobile: boole
 
 	const levels: HeroLevels = { grind: 0, pour: 0, esp: 0, water: 0 };
 
+	// Keep the video on the same timeline as the stage captions:
+	// p (0..1) comes from the caption timer; seek when the video drifts, pause when the timer pauses.
+	let lastP = -1;
+	const sync = (p: number) => {
+		const d = video.duration;
+		if (!d || opts.reduceMotion) return;
+		const target = Math.min(p * d, d - 0.05);
+		if (Math.abs(video.currentTime - target) > 0.35) video.currentTime = target;
+		const moving = p !== lastP && p < 1;
+		lastP = p;
+		if (moving && video.paused) play();
+		else if (!moving && !video.paused) video.pause();
+	};
+
 	return {
-		update: () => {},
+		update: (p: number) => sync(p),
 		resize: () => {},
 		setPointer: () => {},
 		theme: () => {},

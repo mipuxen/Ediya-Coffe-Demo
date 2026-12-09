@@ -12,7 +12,7 @@
 ![MUI](https://img.shields.io/badge/MUI_5-007FFF?logo=mui&logoColor=fff)
 ![Vercel](https://img.shields.io/badge/Deployed_on_Vercel-000?logo=vercel&logoColor=fff)
 
-<img src="docs/screenshots/menu-desktop.png" alt="Menu page" width="820">
+<img src="docs/screenshots/hero-desktop.png" alt="Home hero: the iced Americano story, from beans to the finished glass" width="820">
 
 </div>
 
@@ -28,7 +28,7 @@ Browse the menu on your phone, add drinks to a cart, and the cart turns into a s
 > *(Two large iced Americanos, please.)*
 
 ## Features
-- **Video hero**: a vertical, AI-generated video of one iced Americano being made (beans → grinder → ice → water → espresso → finished glass).
+- **Hero story**: five AI-generated stills of one iced Americano (beans → grinder → espresso over ice → water → finished glass), cut into a 10-second video with slow zooms and crossfades; the stage captions follow the video.
 - **Menu**: 61 drinks with category chips, filters (iced-only, zero sugar, caffeine-free), sorting and search.
 - **Drink detail**: a draggable 3D glass (three.js), size / temperature / options and taste bars.
 - **Cart → order phrase**: copy the Korean sentence for the counter.
