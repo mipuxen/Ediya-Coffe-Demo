@@ -5,18 +5,18 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import withLayoutBasic from '../../libs/components/layout/LayoutBasic';
-import DrinkCard from '../../libs/components/ediya/DrinkCard';
+import DrinkCard from '../../libs/components/blueroad/DrinkCard';
 import { BANANA_ITEMS, MENU, fmtWon, getItem } from '../../libs/data/menu';
 import { Size, Temp } from '../../libs/types/menu/menu';
-import { useItemText } from '../../libs/ediya/useItemText';
-import { glassSvg } from '../../libs/ediya/glassSvg';
-import { webglOK } from '../../libs/ediya/constants';
-import { addToCart } from '../../libs/ediya/cart';
-import { AU } from '../../libs/ediya/sound';
-import { toast } from '../../libs/components/ediya/Toast';
+import { useItemText } from '../../libs/blueroad/useItemText';
+import { glassSvg } from '../../libs/blueroad/glassSvg';
+import { webglOK } from '../../libs/blueroad/constants';
+import { addToCart } from '../../libs/blueroad/cart';
+import { AU } from '../../libs/blueroad/sound';
+import { toast } from '../../libs/components/blueroad/Toast';
 import { cartOpenVar, favVar } from '../../apollo/store';
 import { useReactiveVar } from '@apollo/client';
-import { pushRecent, toggleFav } from '../../libs/ediya/me';
+import { pushRecent, toggleFav } from '../../libs/blueroad/me';
 
 export const getStaticProps = async ({ locale }: any) => ({
 	props: {
@@ -67,7 +67,7 @@ const MenuDetail: NextPage = () => {
 			return;
 		}
 		let disposed = false;
-		import('../../libs/ediya/glassViewer').then(({ createGlassViewer }) => {
+		import('../../libs/blueroad/glassViewer').then(({ createGlassViewer }) => {
 			if (disposed) return;
 			try {
 				viewer.current = createGlassViewer(c, window.matchMedia('(max-width: 760px)').matches, window.matchMedia('(prefers-reduced-motion: reduce)').matches);

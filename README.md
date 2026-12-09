@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ediya BlueRoad
+# BlueRoad Coffee
 
 **A coffee-shop website that helps non-Korean speakers order at the counter.**
 
@@ -12,11 +12,11 @@
 ![MUI](https://img.shields.io/badge/MUI_5-007FFF?logo=mui&logoColor=fff)
 ![Vercel](https://img.shields.io/badge/Deployed_on_Vercel-000?logo=vercel&logoColor=fff)
 
-<img src="docs/screenshots/hero-desktop.png" alt="Home hero with the iced Americano video" width="820">
+<img src="docs/screenshots/menu-desktop.png" alt="Menu page" width="820">
 
 </div>
 
-> **Unofficial concept project.** Built by a barista at an Ediya Coffee store in Yeongdeok, South Korea, as a portfolio piece. It is not the official Ediya website and has no ordering or payment.
+> **Concept project.** BlueRoad Coffee is a fictional café on the Yeongdeok Blue Road, designed and built by a barista in Yeongdeok, South Korea, as a portfolio piece. It has no ordering or payment.
 
 ## The problem
 Visitors to a small coastal town often don't speak much Korean. At a café counter they know what they want but not how to say it.
@@ -32,7 +32,7 @@ Browse the menu on your phone, add drinks to a cart, and the cart turns into a s
 - **Menu**: 61 drinks with category chips, filters (iced-only, zero sugar, caffeine-free), sorting and search.
 - **Drink detail**: a draggable 3D glass (three.js), size / temperature / options and taste bars.
 - **Cart → order phrase**: copy the Korean sentence for the counter.
-- **My Ediya**: favourites, recently viewed and order history, saved in the browser. No account needed.
+- **My BlueRoad**: favourites, recently viewed and order history, saved in the browser. No account needed.
 - **Korean, English and Russian**, with separate desktop and mobile layouts.
 
 ## Tech stack
@@ -56,15 +56,15 @@ yarn dev            # http://localhost:3000
 ## Project structure
 ```
 pages/                  index, menu, menu/detail, store, mypage, cs, 404
-libs/ediya/             heroScene.ts (hero video), glassViewer.ts, sound.ts, cart.ts, me.ts
-libs/components/ediya/  hero, cart drawer, drink card, map, My Ediya, Help
+libs/blueroad/          heroScene.ts (hero video), glassViewer.ts, sound.ts, cart.ts, me.ts
+libs/components/blueroad/ hero, cart drawer, drink card, map, My BlueRoad, Help
 libs/data/              menu.ts, help.ts
 public/video/           hero video
-scss/ediya.scss         brand styles
+scss/blueroad.scss      brand styles
 ```
 
 ## Notes
-- Prices follow the in-store menu board and may change; taste descriptions are general, not real recipes.
+- The menu and prices are samples for a fictional café; taste descriptions are general, not real recipes.
 - Started from the open-source Nestar Next.js template; its real-estate and backend features were removed.
 
 ## Author

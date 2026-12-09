@@ -5,9 +5,9 @@ import { Box, Stack } from '@mui/material';
 import PlayArrowRoundedIcon from '@mui/icons-material/PlayArrowRounded';
 import PauseRoundedIcon from '@mui/icons-material/PauseRounded';
 import ReplayRoundedIcon from '@mui/icons-material/ReplayRounded';
-import { STAGES, pickHeroVideo, webglOK } from '../../ediya/constants';
-import { AU } from '../../ediya/sound';
-import { glassSvg } from '../../ediya/glassSvg';
+import { STAGES, pickHeroVideo, webglOK } from '../../blueroad/constants';
+import { AU } from '../../blueroad/sound';
+import { glassSvg } from '../../blueroad/glassSvg';
 import { MENU } from '../../data/menu';
 
 /* The whole story plays by itself, no scrolling needed; the chips jump to a stage and the button pauses/plays.
@@ -124,7 +124,7 @@ const HeroStory = () => {
 			lastStage = -1,
 			lastProg = -1,
 			disposed = false;
-		import('../../ediya/heroScene').then(({ createHeroScene }) => {
+		import('../../blueroad/heroScene').then(({ createHeroScene }) => {
 			if (disposed) return;
 			try {
 				scene = createHeroScene(canvas, { mobile, reduceMotion: reduce, onFx: (n, i) => AU.fx(n, i) });

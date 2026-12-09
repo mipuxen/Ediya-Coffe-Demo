@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { useTranslation } from 'next-i18next';
 import { CATEGORIES, MENU } from '../../../data/menu';
-import { glassSvg } from '../../../ediya/glassSvg';
+import { glassSvg } from '../../../blueroad/glassSvg';
 
 /* one tile per menu category, each with the glass of its first drink */
 const PICK: Record<string, number> = { cf: 0, nc: 24, bl: 39, jt: 45, sf: 58 };

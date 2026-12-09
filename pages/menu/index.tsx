@@ -6,7 +6,7 @@ import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import { Stack } from '@mui/material';
 import SearchRoundedIcon from '@mui/icons-material/SearchRounded';
 import withLayoutBasic from '../../libs/components/layout/LayoutBasic';
-import DrinkCard from '../../libs/components/ediya/DrinkCard';
+import DrinkCard from '../../libs/components/blueroad/DrinkCard';
 import { CATEGORIES, MENU } from '../../libs/data/menu';
 import { MenuCategory } from '../../libs/types/menu/menu';
 

@@ -3,13 +3,13 @@ import Link from 'next/link';
 import { useTranslation } from 'next-i18next';
 import { MenuItem } from '../../types/menu/menu';
 import { fmtWon } from '../../data/menu';
-import { glassSvg } from '../../ediya/glassSvg';
-import { useItemText } from '../../ediya/useItemText';
-import { addToCart } from '../../ediya/cart';
+import { glassSvg } from '../../blueroad/glassSvg';
+import { useItemText } from '../../blueroad/useItemText';
+import { addToCart } from '../../blueroad/cart';
 import { useReactiveVar } from '@apollo/client';
 import { favVar } from '../../../apollo/store';
-import { toggleFav } from '../../ediya/me';
-import { AU } from '../../ediya/sound';
+import { toggleFav } from '../../blueroad/me';
+import { AU } from '../../blueroad/sound';
 import { toast } from './Toast';
 
 const DrinkCard = ({ item }: { item: MenuItem }) => {

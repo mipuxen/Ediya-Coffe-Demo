@@ -5,7 +5,7 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import { FreeMode } from 'swiper';
 import useDeviceDetect from '../../../hooks/useDeviceDetect';
 import { MENU, SIGNATURE_IDS } from '../../../data/menu';
-import DrinkCard from '../../ediya/DrinkCard';
+import DrinkCard from '../../blueroad/DrinkCard';
 
 const SignatureDrinks = () => {
 	const { t } = useTranslation('common');

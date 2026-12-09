@@ -1,4 +1,4 @@
-/* Ediya Coffee 블루로드점 — menu data (prices in KRW from the in-store board) */
+/* BlueRoad Coffee — menu data (sample prices in KRW) */
 import { MenuItem, MenuCategory } from '../types/menu/menu';
 
 type RawRow = [MenuCategory, string, string, number, number | null, string, number, number, number, string, string, 'n' | 'c' | 'f', string[], [string, string]];

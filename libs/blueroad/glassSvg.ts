@@ -30,7 +30,7 @@ export function glassSvg(it: MenuItem, o: { height?: number; hot?: boolean; logo
     ${it.c2 && it.c2 !== it.c1 ? `<path d="M20 90 Q40 80 52 100 T84 96 T110 110 V170 H20Z" fill="${c2}" opacity=".55"/>` : ''}
     ${ice ? `<g fill="#e4f3ff" fill-opacity=".55" stroke="#fff" stroke-opacity=".6"><rect x="34" y="58" width="22" height="22" rx="4" transform="rotate(12 45 69)"/><rect x="62" y="64" width="22" height="22" rx="4" transform="rotate(-14 73 75)"/><rect x="44" y="92" width="22" height="22" rx="4" transform="rotate(8 55 103)"/></g>` : ''}
     <rect x="30" y="34" width="8" height="130" fill="#fff" opacity=".18"/>
-    ${o.logo ? `<text x="60" y="112" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="11" fill="#fff" fill-opacity=".6">EDIYA</text><text x="60" y="125" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="11" fill="#fff" fill-opacity=".6">COFFEE</text>` : ''}</g>${cream}
+    ${o.logo ? `<text x="60" y="112" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="11" fill="#fff" fill-opacity=".6">BLUE</text><text x="60" y="125" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-weight="700" font-size="11" fill="#fff" fill-opacity=".6">ROAD</text>` : ''}</g>${cream}
     ${ice ? `<line x1="70" y1="30" x2="82" y2="-8" stroke="#4ec3ff" stroke-width="6" stroke-linecap="round"/>` : ''}
     ${o.hot ? `<g stroke="#9fb6c8" stroke-opacity=".7" stroke-width="3" fill="none" stroke-linecap="round"><path d="M44 24 Q38 14 46 6 Q52 -2 44 -10"/><path d="M68 24 Q62 14 70 6 Q76 -2 68 -10"/></g>` : ''}`;
 	}

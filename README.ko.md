@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ediya BlueRoad (이디야 블루로드)
+# BlueRoad Coffee (블루로드 커피)
 
 **한국어가 서툰 손님이 카운터에서 주문할 수 있게 돕는 카페 웹사이트. 홈에는 실시간 3D로 음료가 만들어지는 과정을 보여줍니다.**
 
@@ -12,11 +12,11 @@
 ![MUI](https://img.shields.io/badge/MUI_5-007FFF?logo=mui&logoColor=fff)
 ![Vercel](https://img.shields.io/badge/Deployed_on_Vercel-000?logo=vercel&logoColor=fff)
 
-<img src="docs/screenshots/hero-desktop.png" alt="홈 히어로: 3D로 보는 커피 만들기" width="820">
+<img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="820">
 
 </div>
 
-> **비공식 콘셉트 프로젝트.** 영덕 이디야커피 매장의 바리스타가 포트폴리오로 만들었습니다. 이디야커피 공식 사이트가 아니며 주문·결제 기능은 없습니다.
+> **콘셉트 프로젝트.** 블루로드 커피는 영덕 블루로드의 가상 카페이며, 영덕에서 일하는 바리스타가 포트폴리오로 기획하고 만들었습니다. 주문·결제 기능은 없습니다.
 
 ## 문제
 작은 해안 도시를 찾은 방문객은 한국어가 서툰 경우가 많습니다. 카운터 앞에서 먹고 싶은 건 정해도 어떻게 말해야 할지 몰라 막히고, 메뉴판만으로는 도움이 되지 않습니다.
@@ -30,9 +30,9 @@
 
 ## 스크린샷
 
-| 메뉴 (데스크톱) | 홈 (모바일) | 마이 이디야 (모바일) |
-|---|---|---|
-| <img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="420"> | <img src="docs/screenshots/hero-mobile.png" alt="모바일 히어로" width="170"> | <img src="docs/screenshots/my-ediya-mobile.png" alt="모바일 마이 이디야 즐겨찾기" width="170"> |
+| 메뉴 (데스크톱) | 마이 블루로드 (모바일) |
+|---|---|
+| <img src="docs/screenshots/menu-desktop.png" alt="메뉴 페이지" width="420"> | <img src="docs/screenshots/my-blueroad-mobile.png" alt="모바일 마이 블루로드 즐겨찾기" width="170"> |
 
 ## 기능
 - **자동 재생 3D 히어로**(three.js): 봉투와 가위, 실시간 도징 화면이 달린 그라인더, 얼음·에스프레소·물, 반투명 로고가 새겨진 잔까지. 일시정지·다시 보기·5개 단계 칩 제공, 스크롤 불필요.
@@ -41,7 +41,7 @@
 - **메뉴**: 61개 음료, 카테고리, 필터(아이스 전용·제로슈가·카페인 없음), 정렬, 검색.
 - **메뉴 상세**: 드래그로 돌려보는 3D 잔, 사이즈·온도·옵션, 맛 그래프, 함께 보면 좋은 메뉴.
 - **장바구니 → 주문 문구**: 카운터용 한국어 문장 복사.
-- **마이 이디야**: 즐겨찾기, 최근 본 메뉴, 주문 내역, 닉네임. 계정 없이 브라우저에만 저장.
+- **마이 블루로드**: 즐겨찾기, 최근 본 메뉴, 주문 내역, 닉네임. 계정 없이 브라우저에만 저장.
 - **도움말**, SVG 코스 지도가 있는 **매장 · 블루로드** 페이지, 맞춤 404.
 - **한국어(기본)·English·Русский**, 데스크톱/모바일 별도 레이아웃(휴대폰은 하단 탭바).
 
@@ -49,7 +49,7 @@
 | 영역 | 선택 |
 |---|---|
 | 프레임워크 | Next.js 14 (Pages Router), React 18, TypeScript 5 |
-| UI | MUI 5 + SCSS (브랜드 스타일 한 파일: `scss/ediya.scss`) |
+| UI | MUI 5 + SCSS (브랜드 스타일 한 파일: `scss/blueroad.scss`) |
 | 3D | three.js 0.150: 직접 만든 로프트 지오메트리, 인스턴싱, 생성한 환경맵, 캔버스 텍스처 |
 | 오디오 | Web Audio API: 노이즈·필터·엔벨로프로 합성 (오디오 파일 없음) |
 | 상태 | Apollo Client reactive variables + `localStorage` |
@@ -77,11 +77,11 @@ yarn dev            # http://localhost:3000
 `public/video/`에 파일을 넣고 push하면 홈 히어로가 자동으로 영상을 사용하며, 파일이 없으면 3D 애니메이션으로 돌아갑니다.
 
 | 파일 | 비율 | 사용처 |
-|---|---|---|
+|---|---|
 | `story-wide.mp4` | 16:9 | 데스크톱·태블릿 |
 | `story-vertical.mp4` | 9:16 | 휴대폰 |
 
-하나만 있어도 됩니다. 자막과 단계 칩은 영상 타임라인에 맞춰집니다(봉투 0%, 그라인더 22%, 얼음+에스프레소 50%, 물 70%, 완성 88%; `libs/ediya/constants.ts`의 `STAGES`로 조정). 오디오 없는 H.264, 10~16초 반복, 약 5 MB 이하를 권장합니다.
+하나만 있어도 됩니다. 자막과 단계 칩은 영상 타임라인에 맞춰집니다(봉투 0%, 그라인더 22%, 얼음+에스프레소 50%, 물 70%, 완성 88%; `libs/blueroad/constants.ts`의 `STAGES`로 조정). 오디오 없는 H.264, 10~16초 반복, 약 5 MB 이하를 권장합니다.
 ```bash
 ffmpeg -i input.mp4 -an -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart story-wide.mp4
 ```
@@ -89,11 +89,11 @@ ffmpeg -i input.mp4 -an -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -movf
 ## 폴더 구조
 ```
 pages/                  index, menu, menu/detail, store, mypage, cs, 404
-libs/ediya/             heroScene.ts (3D 스토리), glassViewer.ts (음료 잔), kit.ts (3D 도우미),
+libs/blueroad/             heroScene.ts (3D 스토리), glassViewer.ts (음료 잔), kit.ts (3D 도우미),
                         sound.ts (WebAudio), cart.ts (장바구니 + 주문 문구), me.ts (즐겨찾기, 내역)
-libs/components/ediya/  히어로, 장바구니, 음료 카드, 지도, 마이 이디야, 도움말
+libs/components/blueroad/  히어로, 장바구니, 음료 카드, 지도, 마이 블루로드, 도움말
 libs/data/              menu.ts (61개 음료), help.ts
-scss/ediya.scss         브랜드 스타일 레이어
+scss/blueroad.scss         브랜드 스타일 레이어
 public/locales/         kr, en, ru 번역
 ```
 
@@ -103,7 +103,7 @@ public/locales/         kr, en, ru 번역
 - [ ] 계정·커뮤니티 게시판용 NestJS + 데이터베이스 API
 
 ## 참고 및 한계
-- 맛 설명은 일반적인 소개이며 실제 레시피와 다를 수 있습니다. 가격은 매장 메뉴판 기준이며 변동될 수 있습니다.
+- 맛 설명은 일반적인 소개이며 실제 레시피와 다를 수 있습니다. 메뉴와 가격은 가상 카페를 위한 예시입니다.
 - 오픈소스 Nestar Next.js 템플릿에서 출발했습니다. 부동산·백엔드 기능은 제거했고, 코드의 약 18%(레이아웃 래퍼, 테마, i18n 설정)는 아직 템플릿 그대로입니다.
 
 ## 만든 사람

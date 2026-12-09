@@ -4,7 +4,7 @@ import { useRouter } from 'next/router';
 import { useTranslation } from 'next-i18next';
 import { useReactiveVar } from '@apollo/client';
 import { favVar, nickVar, ordersVar, recentVar } from '../../../apollo/store';
-import { clearMe, loadMe, setNick } from '../../ediya/me';
+import { clearMe, loadMe, setNick } from '../../blueroad/me';
 import { getItem, fmtWon } from '../../data/menu';
 import { MenuItem } from '../../types/menu/menu';
 import DrinkCard from './DrinkCard';
@@ -15,7 +15,7 @@ const TABS: Tab[] = ['fav', 'recent', 'orders', 'settings'];
 
 const pick = (ids: number[]) => ids.map((i) => getItem(i)).filter(Boolean) as MenuItem[];
 
-const MyEdiya = () => {
+const MyBlueRoad = () => {
 	const { t, i18n } = useTranslation('common');
 	const router = useRouter();
 	const fav = useReactiveVar(favVar);
@@ -61,7 +61,7 @@ const MyEdiya = () => {
 			<div className="container e-col">
 				<div className={'e-my-head'}>
 					<div className={'e-my-avatar'} aria-hidden="true">
-						{(nick || 'E').slice(0, 1).toUpperCase()}
+						{(nick || 'B').slice(0, 1).toUpperCase()}
 					</div>
 					<div>
 						<h2>{nick ? t('my_hello', { nick }) : t('my_guest')}</h2>
@@ -138,4 +138,4 @@ const MyEdiya = () => {
 	);
 };
 
-export default MyEdiya;
+export default MyBlueRoad;

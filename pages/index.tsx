@@ -2,10 +2,10 @@ import { NextPage } from 'next';
 import { Stack } from '@mui/material';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import withLayoutMain from '../libs/components/layout/LayoutHome';
-import SignatureDrinks from '../libs/components/homepage/ediya/SignatureDrinks';
-import CategoryShowcase from '../libs/components/homepage/ediya/CategoryShowcase';
-import StorySteps from '../libs/components/homepage/ediya/StorySteps';
-import BlueRoadMap from '../libs/components/ediya/BlueRoadMap';
+import SignatureDrinks from '../libs/components/homepage/blueroad/SignatureDrinks';
+import CategoryShowcase from '../libs/components/homepage/blueroad/CategoryShowcase';
+import StorySteps from '../libs/components/homepage/blueroad/StorySteps';
+import BlueRoadMap from '../libs/components/blueroad/BlueRoadMap';
 
 export const getStaticProps = async ({ locale }: any) => ({
 	props: {

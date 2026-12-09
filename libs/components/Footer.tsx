@@ -14,7 +14,7 @@ const Footer = () => {
 			<Stack className={'container'}>
 				<Box component={'div'} className={'e-foot-brand'}>
 					<strong>
-						Ediya Coffee <b>블루로드점</b>
+						BlueRoad <b>Coffee</b>
 					</strong>
 					<p>{t('foot_about')}</p>
 					<div className={'e-foot-social'}>
@@ -40,7 +40,7 @@ const Footer = () => {
 			</Stack>
 			<Stack className={'container e-foot-bottom'}>
 				<span>
-					© {new Date().getFullYear()} Ediya Blue Road concept · Made by <b>Khoshimov Shukhratbek</b>
+					© {new Date().getFullYear()} BlueRoad Coffee concept · Made by <b>Khoshimov Shukhratbek</b>
 				</span>
 				<span>{t('foot_disclaimer')}</span>
 			</Stack>
