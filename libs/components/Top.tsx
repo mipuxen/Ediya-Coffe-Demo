@@ -33,14 +33,16 @@ const LINKS = [
 const Logo = () => (
 	<Link href={'/'} className={'e-logo'} aria-label="BlueRoad Coffee">
 		<span className={'e-logo-mark'} aria-hidden="true">
-			<svg viewBox="0 0 64 64" width="34" height="34">
+			<svg viewBox="0 0 64 64" width="36" height="36">
+				<rect width="64" height="64" rx="16" fill="#0f4a72" />
+				<rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#7fd0ff" strokeOpacity="0.25" strokeWidth="1.5" />
 				<defs>
 					<mask id="br-cut">
 						<rect width="64" height="64" fill="#fff" />
-						<path d="M1 35.5 C 12 30, 22 30, 32 32.5 S 51 35.5, 63 29" fill="none" stroke="#000" strokeWidth="3.2" strokeLinecap="round" />
+						<path d="M5 35 C 15 30.5, 23 30.5, 32 32.6 S 49 35, 59 29.6" fill="none" stroke="#000" strokeWidth="3" strokeLinecap="round" />
 					</mask>
 				</defs>
-				<ellipse cx="32" cy="32" rx="28.5" ry="19.5" transform="rotate(-3 32 32)" fill="#F4EFE6" mask="url(#br-cut)" />
+				<ellipse cx="32" cy="32" rx="24" ry="16.5" transform="rotate(-3 32 32)" fill="#F4EFE6" mask="url(#br-cut)" />
 			</svg>
 		</span>
 		<span className={'e-logo-text'}>
