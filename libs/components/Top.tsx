@@ -16,11 +16,11 @@ import useDeviceDetect from '../hooks/useDeviceDetect';
 import Link from 'next/link';
 import { useReactiveVar } from '@apollo/client';
 import { cartOpenVar, cartVar, favVar } from '../../apollo/store';
-import SoundButton from './ediya/SoundButton';
-import CartDrawer from './ediya/CartDrawer';
-import Toast from './ediya/Toast';
-import { cartCount } from '../ediya/cart';
-import { loadMe } from '../ediya/me';
+import SoundButton from './blueroad/SoundButton';
+import CartDrawer from './blueroad/CartDrawer';
+import Toast from './blueroad/Toast';
+import { cartCount } from '../blueroad/cart';
+import { loadMe } from '../blueroad/me';
 
 const LINKS = [
 	{ href: '/', key: 'Home', icon: <HomeOutlinedIcon /> },
@@ -31,7 +31,7 @@ const LINKS = [
 ];
 
 const Logo = () => (
-	<Link href={'/'} className={'e-logo'} aria-label="Ediya Coffee 블루로드점">
+	<Link href={'/'} className={'e-logo'} aria-label="BlueRoad Coffee">
 		<span className={'e-logo-mark'} aria-hidden="true">
 			<svg viewBox="0 0 32 32" width="30" height="30">
 				<rect x="1" y="1" width="30" height="30" rx="9" fill="#0f4a72" />
@@ -40,7 +40,7 @@ const Logo = () => (
 			</svg>
 		</span>
 		<span className={'e-logo-text'}>
-			Ediya Coffee <b>블루로드점</b>
+			BlueRoad <b>Coffee</b>
 		</span>
 	</Link>
 );

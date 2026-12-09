@@ -1,4 +1,4 @@
-/* 3D drink viewer for the menu detail page: tumbler (with frosted EDIYA COFFEE), ice, cream, steam, or an ice-cream cup */
+/* 3D drink viewer for the menu detail page: tumbler (with frosted BLUEROAD COFFEE), ice, cream, steam, or an ice-cream cup */
 import * as THREE from 'three';
 import * as KIT from './kit';
 import { MenuItem, Size, Temp } from '../types/menu/menu';

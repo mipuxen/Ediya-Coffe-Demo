@@ -2,7 +2,7 @@ import { cartVar } from '../../apollo/store';
 import { CartItem, MenuItem, Size, Temp } from '../types/menu/menu';
 import { getItem } from '../data/menu';
 
-const KEY = 'ediya-cart';
+const KEY = 'blueroad-cart';
 
 export const unitPrice = (c: CartItem) => {
 	const it = getItem(c.id);

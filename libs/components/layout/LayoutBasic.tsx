@@ -60,8 +60,8 @@ const withLayoutBasic = (Component: any) => {
 			return (
 				<>
 					<Head>
-						<title>{`${t(memoizedValues.title)} · Ediya Coffee 블루로드점`}</title>
-						<meta name={'title'} content={`Ediya Coffee 블루로드점`} />
+						<title>{`${t(memoizedValues.title)} · BlueRoad Coffee`}</title>
+						<meta name={'title'} content={`BlueRoad Coffee`} />
 					</Head>
 					<Stack id="mobile-wrap">
 						<Stack id={'top'}>
@@ -87,8 +87,8 @@ const withLayoutBasic = (Component: any) => {
 			return (
 				<>
 					<Head>
-						<title>{`${t(memoizedValues.title)} · Ediya Coffee 블루로드점`}</title>
-						<meta name={'title'} content={`Ediya Coffee 블루로드점`} />
+						<title>{`${t(memoizedValues.title)} · BlueRoad Coffee`}</title>
+						<meta name={'title'} content={`BlueRoad Coffee`} />
 					</Head>
 					<Stack id="pc-wrap">
 						<Stack id={'top'}>

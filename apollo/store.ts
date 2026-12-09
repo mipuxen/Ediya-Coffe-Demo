@@ -1,7 +1,7 @@
 import { makeVar } from '@apollo/client';
 import { CartItem } from '../libs/types/menu/menu';
 
-/** Client-only state. Cart, favourites, history and nickname persist to localStorage (libs/ediya/*). **/
+/** Client-only state. Cart, favourites, history and nickname persist to localStorage (libs/blueroad/*). **/
 export const cartVar = makeVar<CartItem[]>([]);
 export const cartOpenVar = makeVar<boolean>(false);
 export const soundOnVar = makeVar<boolean>(false);

@@ -1,4 +1,4 @@
-/* Shared 3D helpers for the Ediya hero + drink viewer (three.js 0.150) */
+/* Shared 3D helpers for the BlueRoad hero + drink viewer (three.js 0.150) */
 import * as THREE from 'three';
 
 /* treat hex colours as sRGB (three 0.150 defaults to legacy linear, which washes everything out) */
@@ -199,8 +199,8 @@ export function logoCanvas(cv?: HTMLCanvasElement) {
 	x.textBaseline = 'middle';
 	x.fillStyle = 'rgba(255,255,255,.95)';
 	x.font = '700 200px Poppins, "Pretendard Variable", Arial, sans-serif';
-	x.fillText('EDIYA', 512, 170);
-	x.fillText('COFFEE', 512, 360);
+	x.fillText('BLUE', 512, 170);
+	x.fillText('ROAD', 512, 360);
 	return c;
 }
 

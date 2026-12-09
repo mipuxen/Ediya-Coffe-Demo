@@ -1,4 +1,4 @@
-/* Procedural sound for the Ediya site: sea/cafe ambience + effects synced to the hero animation.
+/* Procedural sound for the BlueRoad site: sea/cafe ambience + effects synced to the hero animation.
    Nothing is created until the user presses the sound button; every level change ramps, so no clicks or pops. */
 import { HeroLevels } from './constants';
 

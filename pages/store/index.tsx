@@ -7,7 +7,7 @@ import LocalCafeOutlinedIcon from '@mui/icons-material/LocalCafeOutlined';
 import RecordVoiceOverOutlinedIcon from '@mui/icons-material/RecordVoiceOverOutlined';
 import HikingOutlinedIcon from '@mui/icons-material/HikingOutlined';
 import withLayoutBasic from '../../libs/components/layout/LayoutBasic';
-import BlueRoadMap from '../../libs/components/ediya/BlueRoadMap';
+import BlueRoadMap from '../../libs/components/blueroad/BlueRoadMap';
 
 export const getStaticProps = async ({ locale }: any) => ({
 	props: {

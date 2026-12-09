@@ -1,7 +1,7 @@
 import { NextPage } from 'next';
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations';
 import withLayoutBasic from '../../libs/components/layout/LayoutBasic';
-import MyEdiya from '../../libs/components/ediya/MyEdiya';
+import MyBlueRoad from '../../libs/components/blueroad/MyBlueRoad';
 
 export const getStaticProps = async ({ locale }: any) => ({
 	props: {
@@ -9,6 +9,6 @@ export const getStaticProps = async ({ locale }: any) => ({
 	},
 });
 
-const MyPage: NextPage = () => <MyEdiya />;
+const MyPage: NextPage = () => <MyBlueRoad />;
 
 export default withLayoutBasic(MyPage);

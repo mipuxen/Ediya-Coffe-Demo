@@ -1,4 +1,4 @@
-/* Ediya hero: vertical AI video (beans -> grinder -> ice -> water -> espresso -> iced americano).
+/* BlueRoad hero: vertical AI video (beans -> grinder -> ice -> water -> espresso -> iced americano).
    Replaces the old Three.js scene but keeps the same API, so the hero component needs no changes. */
 import { HeroLevels } from './constants';
 export { STAGES } from './constants';
@@ -16,7 +16,7 @@ export interface HeroScene {
 	levels: HeroLevels;
 }
 
-const VIDEO_SRC = '/video/ediya-americano.mp4';
+const VIDEO_SRC = '/video/blueroad-americano.mp4';
 
 export function createHeroScene(canvas: HTMLCanvasElement, opts: { mobile: boolean; reduceMotion: boolean; onFx?: (name: string, i?: number) => void }): HeroScene {
 	const host = canvas.parentElement as HTMLElement;

@@ -2,8 +2,8 @@ import { favVar, nickVar, ordersVar, recentVar, SavedOrder } from '../../apollo/
 import { CartItem } from '../types/menu/menu';
 import { cartCount, cartTotal } from './cart';
 
-/** Everything "My Ediya" shows lives in this browser only (no account, no server). **/
-const K = { fav: 'ediya-fav', recent: 'ediya-recent', orders: 'ediya-orders', nick: 'ediya-nick' };
+/** Everything "My BlueRoad" shows lives in this browser only (no account, no server). **/
+const K = { fav: 'blueroad-fav', recent: 'blueroad-recent', orders: 'blueroad-orders', nick: 'blueroad-nick' };
 const MAX_RECENT = 12;
 const MAX_ORDERS = 20;
 

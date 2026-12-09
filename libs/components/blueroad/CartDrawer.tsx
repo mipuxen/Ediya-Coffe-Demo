@@ -3,11 +3,11 @@ import { useReactiveVar } from '@apollo/client';
 import { useTranslation } from 'next-i18next';
 import CloseRoundedIcon from '@mui/icons-material/CloseRounded';
 import { cartOpenVar, cartVar } from '../../../apollo/store';
-import { cartTotal, changeQty, clearCart, koOrder, loadCart, unitPrice } from '../../ediya/cart';
+import { cartTotal, changeQty, clearCart, koOrder, loadCart, unitPrice } from '../../blueroad/cart';
 import { fmtWon, getItem } from '../../data/menu';
-import { useItemText } from '../../ediya/useItemText';
+import { useItemText } from '../../blueroad/useItemText';
 import { toast } from './Toast';
-import { loadMe, saveOrder } from '../../ediya/me';
+import { loadMe, saveOrder } from '../../blueroad/me';
 
 const CartDrawer = () => {
 	const { t } = useTranslation('common');
